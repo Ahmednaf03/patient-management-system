@@ -168,9 +168,12 @@ $queryString = http_build_query([
         <td><?= htmlspecialchars($p['doctor_name'] ?? '—') ?></td>
 
         <td>
-            <a href="edit.php?id=<?= $p['id'] ?>">Edit</a> |
+            <a href="edit.php?id=<?= $p['id'] ?>"> 
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"><g fill="green" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path stroke-dasharray="20" stroke-dashoffset="20" d="M3 21h18"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.2s" values="20;0"/></path><path stroke-dasharray="48" stroke-dashoffset="48" d="M7 17v-4l10 -10l4 4l-10 10h-4"><animate fill="freeze" attributeName="stroke-dashoffset" begin="0.2s" dur="0.6s" values="48;0"/></path><path stroke-dasharray="8" stroke-dashoffset="8" d="M14 6l4 4"><animate fill="freeze" attributeName="stroke-dashoffset" begin="0.8s" dur="0.2s" values="8;0"/></path></g></svg>
+            </a> |
             <a href="delete.php?id=<?= $p['id'] ?>"
-               onclick="return confirm('Delete patient?')">Delete</a>
+               onclick="return confirm('Delete patient?')">
+               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="red" d="M7 21q-.825 0-1.412-.587T5 19V6H4V4h5V3h6v1h5v2h-1v13q0 .825-.587 1.413T17 21zM17 6H7v13h10zM9 17h2V8H9zm4 0h2V8h-2zM7 6v13z"/></svg></a>
         </td>
     </tr>
 <?php endforeach; ?>
